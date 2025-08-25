@@ -1,4 +1,10 @@
-## Hi there 👋
+# Halo semua! 
+
+Perkenalkan nama saya **Mochamad Fajar Krisdianto**.<br>
+
+Saya kuliah Di Universitas Negeri Surabaya sejak 2023.<br>
+
+Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/mochamad-fajar-krisdianto/) ku ya.
 
 <!--
 **japar2056J/japar2056J** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
